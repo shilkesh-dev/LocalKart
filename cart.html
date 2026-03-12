@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart - LocalKart</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">LocalKart</a>
+
+    <div>
+      <a class="nav-link d-inline text-white" href="index.html">Home</a>
+      <a class="nav-link d-inline text-white" href="products.html">Products</a>
+      <a class="nav-link d-inline text-white position-relative" href="cart.html">
+        Cart
+        <span class="badge bg-danger" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Your Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <h4 class="mt-4">Total: ₹<span id="totalPrice">0</span></h4>
+
+    <a href="checkout.html" class="btn btn-success mt-3">Proceed to Checkout</a>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    © 2026 LocalKart | Fresh Groceries Near You
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

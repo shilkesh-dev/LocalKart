@@ -1,0 +1,39 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 24px;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Fix image size */
+.card-img-top {
+    width: 100%;
+    height: 200px;       /* Same height for all */
+    object-fit: cover;   /* Crop properly */
+}
+
+/* Button */
+.btn-success {
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
